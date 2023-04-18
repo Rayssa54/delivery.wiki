@@ -51,10 +51,11 @@
 | Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
 | :---         |     :---:      |          ---: |:---         |     :---:      |         
 | Tornar mais eficiente o atendimento da Hamburgueria  | Alta |  Manter o controle diário de entrada/saída dos pedidos e controlar o atendimento dos clientes  | Método Utilizando uma aplicaçao de desenvolvimento para gerenciar a Hamburgueria dos clientes e funcionarios. |Exercer uma gerência mais eficiente da vida dos clientes e funcionarios da Hamburgueria com o auxílio de uma aplicação/software com maior confiabilidade no sistema | 
-|Notificar os responsaveis e clientes| Alta |Informar os responsáveis sobre entrada/saída dos pedidos|Os responsáveis recebem uma mensagem sobre a entrada dos pedidos,no WhatsApp porém os clientes não são informados sobre o tempo certo que seu pedido levará para ser entregue|Os responsáveis receberão uma mensagem informando a entrada e saída dos pedidos dos clientes, além de uma plataforma web para acessar o histórico da espera e entrega dos pedidos|
+|Notificar os responsaveis e clientes| Alta |Informar os responsáveis sobre a espera e entrega dos pedidos|Os responsáveis recebem uma mensagem sobre a entrada dos pedidos,no WhatsApp porém os clientes não são informados sobre o tempo certo que seu pedido levará para ser entregue|Os responsáveis receberão uma mensagem informando a entrada e saída dos pedidos dos clientes, além de uma plataforma web para acessar o histórico da espera e entrega dos pedidos|
 
 # 4 Visão geral do produto 
 ## 4.1 Perspectiva do Produto
+O sistema permitirá à hamburgueria gerenciar a entrada e saida de pedidos de forma eletrônica e eficiente,além disso tambem irá conter o historico caso o proprietario queira conferir o andamento dos pedidos que foram feitos. Isso ajudará a melhorar a eficiência e a satisfação do cliente.
 
 
 
