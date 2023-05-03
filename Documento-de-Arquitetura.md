@@ -7,4 +7,32 @@ Este documento tem como objetivo apresentar uma análise da situação atual da 
 
 Este documento tem como finalidade registrar as visões de casos de uso e lógica do projeto da hamburgueria.
 
-# Visão dos Casos de Uso
+## Visão dos Casos de Uso
+/
+/
+/
+/
+# 2.1 Atores de Casos de Uso
+
+| Ator | Descrição |
+| --- | --- |
+| Cliente | O cliente poderá consultar o cardápio, fazer o pedido, acompanhar o status do pedido e avaliar sua experiência de compra. |
+| Atendente | O atendente poderá gerenciar os pedidos, mudar o status do pedido e receber notificações sobre novos pedidos. |
+| Dono | O dono poderá acessar os relatórios dos pedidos, as avaliações e poderá informar sobre possíveis promoções. |
+## 2.2 Descrições de Casos de Uso
+
+
+
+|Casos de Uso | Descrição|
+--- | ---
+|UC01 - Consultar Cardápio | O cliente poderá visualizar o cardápio com os itens disponíveis para compra.|
+|UC02 - Fazer Pedido | O cliente poderá selecionar os itens do cardápio e fazer seu pedido.|
+|UC03 - Acompanhar Pedido | O cliente poderá visualizar o status do seu pedido, desde o momento da realização até a entrega.|
+|UC04 - Avaliar Experiência de Compra | O cliente poderá avaliar sua experiência de compra, atribuindo uma nota e deixando um comentário.|
+|UC05 - Gerenciar Pedidos | O atendente poderá gerenciar os pedidos recebidos, atualizando seu status (preparando, em entrega, entregue, etc.).|
+|UC06 - Receber Notificações | O atendente receberá notificações sobre novos pedidos realizados pelos clientes.|
+|UC07 - Acessar Relatórios | O dono poderá acessar relatórios sobre os pedidos realizados, incluindo informações sobre os produtos mais vendidos e a média de avaliações dos clientes.|
+|UC08 - Informar Promoções | O dono poderá informar possíveis promoções, incluindo descontos ou brindes, para serem divulgadas aos clientes.|
+
+# 3. Visão Lógica
+## 3.1 Classe
