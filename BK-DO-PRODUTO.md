@@ -19,11 +19,13 @@
 
 # Planejamento da Release
 ## Histórias
-◉ Cliente1-acompanhar o status do meu pedido
-### ◉ Atendente1-sistema de notificação quando um novo pedido é feito
-### ◉ Dono1-visão geral do desempenho da hamburgueria em relação aos pedidos
-### ◉ Cliente2-possa avaliar a minha experiência de compra, dando notas para a qualidade da comida
-### ◉ Dono2-informar meus clientes sobre as promoções e ofertas da minha hamburgueria
+
+###  -Cliente1-acompanhar o status do meu pedido
+ ### - Atendente1-sistema de notificação quando um novo pedido é feito
+ ### - Dono1-visão geral do desempenho da hamburgueria em relação aos pedidos
+ ### - Cliente2-possa avaliar a minha experiência de compra, dando notas para a qualidade da comida
+ ### - Dono2-informar meus clientes sobre as promoções e ofertas da minha hamburgueria
+
 
 ## Valor agregado
 
