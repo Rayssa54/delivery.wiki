@@ -27,3 +27,35 @@ A Hamburgeria identificou uma oportunidade de negócios ao reconhecer os problem
 | cujo impacto é | falta de gerenciamento,e controle da entrada e saida dos pedidos. |
 | e uma boa solução seria | um controle informatizado da entrada e saida dos pedidos. |
 
+## 2.3 Instrução de posição do produto
+
+| Para| o corpo docente e responsáveis |
+| --- | --- |
+| que | necessitam de uma ferramenta para o controle do gerenciamento de pedidos |
+| o(a) |hamburgueria é uma aplicação web|
+| que | faz o controle dos pedidos mantendo os clientes cientes e aumentando o controle dos pedidos |
+| diferente do | método tradicional feito manualmente |
+| nosso produto | é um alternativa gratuita e funcional para o problema existente. |
+
+# 3 Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+
+| Nome | Descrição | Responsabilidade |
+| :---         |     :---:      |          ---: |
+| Equipe de desenvolvimento | Estudantes do IFPI-Campus Angical | Desenvolver e Implementar o software.|
+| Equipe de Gestão de Projeto    | Estudantes do IFPI-Campus Angical   | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.    |
+| Clientes     | Senhor Burguer       | Emplementar um software para o gerenciamento de pedidos.    |
+
+## 3.2 Principais necessidades da parte interessada
+
+| Necessidade | Prioridade | Interesses |Solução atual | Solução proposta |
+| :---         |     :---:      |          ---: |         ---: |         ---: |
+| Gerir os pedidos  | Alta     | Manter o controle diário de entrada/saída dos pedidos    |Método manual e ineficiente,    |Exercer uma gerência mais eficiente dos pedidos com o auxílio de um software com maior confiabilidade que a forma de atendimento anterior  |
+| Notificar os responsáveis.| Alta       |Informar os responsáveis sobre entrada/saída dos pedidos  |Os responsaveis recebem uma mensagem via whatsApp mas gera o acumulo de pedidos    |Os responsáveis receberão um SMS informando a entrada e saída do pedidos além do dono poder informar os clientes sobre possiveis promoções.
+
+# 4 Visão geral do produto
+## 4.1 Perspectiva do Produto
+
+O sistema a ser desenvolvido para a Hamburgeria oferecerá uma solução informatizada e eficiente para o gerenciamento de pedidos, visando melhorar a experiência dos clientes e otimizar os processos internos.
+
+    |
