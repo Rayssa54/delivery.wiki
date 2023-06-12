@@ -7,11 +7,10 @@ Este documento tem como objetivo apresentar uma análise da situação atual da 
 
 Este documento tem como finalidade registrar as visões de casos de uso e lógica do projeto da hamburgueria.
 
-## Visão dos Casos de Uso
-/
-/
-/
-/
+# 2 Visão dos Casos de Uso
+![Diagrama GitHub2 drawio](https://github.com/Rayssa54/delivery/assets/127894795/d1c8310a-a624-424a-b281-8a889c0690cb)
+
+
 # 2.1 Atores de Casos de Uso
 
 | Ator | Descrição |
@@ -35,4 +34,7 @@ Este documento tem como finalidade registrar as visões de casos de uso e lógic
 |UC08 - Informar Promoções | O dono poderá informar possíveis promoções, incluindo descontos ou brindes, para serem divulgadas aos clientes.|
 
 # 3. Visão Lógica
+
 ## 3.1 Classe
+
+![Diagrama Delivery drawio](https://github.com/Rayssa54/delivery/assets/127894795/1e332843-c4c0-4b6f-b3cc-04ac94698021)
